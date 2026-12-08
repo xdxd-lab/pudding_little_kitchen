@@ -72,8 +72,23 @@ GitHub 已由 `xdxd-lab/pompompurin_little_kitchen` 更名為 [xdxd-lab/pudding_
 - [ ] 找回參考照片與離線 Blender source；本機 manifest 說明它們未隨 public 資產交付。
 - [ ] 對照 V69–V71 北極熊語音及完整逐句文字／播放邏輯，完成逐句試聽；確認後才選擇整合額外語音。
 - [ ] 補兩台實機手機、實際剪貼簿、E/Z/X 雙人同步、雙人切場景、多人碰撞與技能中斷等驗收；既有 V71 測試問題及 V72 未改多人玩法的限制仍保留。
-- [ ] 以記錄好的 Python／Pillow 測試環境定位完整測試逾時，取得完整摘要；不能用 build 或定向通過取代全套驗收。
+- [ ] 以記錄好的 Python／Pillow 測試環境定位完整測試逾時，取得自然完成的完整結果（現有中止摘要另見 Validation）；不能用 build 或定向通過取代全套驗收。
 - [ ] 針對隔離建置所見依賴稽核結果評估工具升級；不得以自動修復直接改動封存快照，詳見 Validation。
+
+## 2026-12-09 待辦 1–6 追查
+
+本節將本輪取得的證據與待驗部分分列，不將任何待辦整項標成完成。PM 於本日轉交三路 QA2 最終結果；DEV 的獨立靜態核對與 hash 驗證另見 [Asset-Analysis](Asset-Analysis.md#2026-12-09-技術線索與證據界線)。
+
+| 待辦 | 本輪可證實事項 | 仍未知／下一步 |
+| --- | --- | --- |
+| 1：Sites 來源存取 | PM QA2 重查 metadata：#108 active，公開首頁標 V72；版本清單仍為 `404 project_not_found`。 | 無法讀取版本歷史與完整正式來源，不能由 active metadata 補成來源／部署 SHA。恢復權限後取得完整來源樹、lockfile、建置／hosting 配置、migrations 與部署記錄。 |
+| 2：ZIP 來源指標 | PM QA2 在本文件 repo、GitHub commit 查詢／搜尋及限定 43 個可見本機 Git tree，未命中 ZIP 註解 SHA。 | 只是上述搜尋範圍的無命中，並非該 commit 不存在。仍須確認原始 repository、完整提交與封裝／部署映射；不推定 v91=Sites #91。 |
+| 3：其他歷史版本／工作樹 | 上述限定 Git 搜尋擴充了已查範圍，尚未取得可驗證的另一份正式遊戲來源。 | 仍可能位於不同名稱、其他帳號／磁碟／工作區、不可見或未遍歷的 repository；不能宣稱已找齊或清完。 |
+| 4：素材 provenance | GLB scene extras 留有照片檔名參照；角色 baked faces 另有來源與產生器 hash 線索。 | 內嵌文字與 hash 不能證明作者、權利或實際創作流程，不將未知欄位改成已授權。 |
+| 5：照片／Blender source | PM QA2 讀到兩版 surprised 的 `reference=1000013469.jpg`、`pompompurin.glb` 的 `reference_source=1000013468.jpg`；Projects／Downloads 精確檔名搜尋未找到照片。 | 只確認內嵌參照，未取得照片實體或離線 Blender source；搜尋無命中不等於不存在。 |
+| 6：北極熊語音 | PM QA2 核對本機 `gemini-tts/outputs/polar72`：72 WAV、逐句 CSV（`lines.csv`）及 manifest 對應 72/72，WAV 均可讀、單聲道 16-bit／24 kHz，與 ZIP 同名內容的 SHA 相符；`voice_reported` 全為 null。 | README 明記尚未逐句試聽；檔案／文字對應與格式可讀不等於聽審、角色身份、權利或正式 V69–V71 實際採用。需取得正式語音映射、場景／觸發條件、音檔 hash，逐句核對與試聽後才考慮整合。 |
+
+以上追查沒有新增或公開來源程式、照片、語音或模型，也沒有修改原始素材。全套測試的舊日誌尾端另已重新核對，屬既有紀錄補正，非本輪重跑；見 [Validation](Validation.md)。
 
 ## 素材權利與發布界線
 
