@@ -4,11 +4,11 @@
 
 ## 版本對照
 
-以下四種標記分開追蹤，不能互相替代。
+依使用者更正，程式碼標記與發布版號原本不同，須分開追蹤；Sites 平台版本、封存檔名與來源 commit 也不能互相替代。不能依版號大小判定來源年代或完整版本對應。
 
 | 對象 | 已知標記 | 證據與限制 |
 | --- | --- | --- |
-| 本機來源快照的產品標記 | V64 | README 開頭、`public/index.html` 與 `public/main.js`；不是正式 V72 的完整替代來源。 |
+| 本機來源快照的程式碼標記 | V64 | README 開頭、`public/index.html` 與 `public/main.js`；此為程式內標記，不能據此判定其發布版號；尚未證實是正式 V72 的完整替代來源。 |
 | 封存檔名 | `pudding-little-kitchen-v91-source.zip` | 頂層為 `pudding-little-kitchen-v91/`。v91 是檔名標記；是否對應 Sites #91 尚未證實。 |
 | ZIP 註解 | `edf2410f5d10eaa69c939b07508aeca4617f7b5f` | 實際讀到的來源指標，尚未定位其來源 repository 或 commit；不能稱作已證實的 GitHub／Sites commit。 |
 | 正式產品 | V72 | [發布紀錄](../Patch-Note.md)；PM 於本日核對公開站點首頁回傳「布丁狗的小廚房 · V72」。 |
@@ -17,6 +17,18 @@
 | V61 的基底來源記錄 | V60 `9362f18e07009e70850506ccb366fa373c84128e` | 本機 `STAGE_MANIFEST.md` 的歷史敘述，未取得該 commit 作獨立核對。 |
 | GitHub 文件基準 | main `cadc10b48ffa9129f5acd666e303143bec5f6c39` | 文件提交；不是遊戲來源提交或 Sites 部署。 |
 | 舊文件分支 | `docs/v72-release` `3d547196839fba410aa8c23b8e5c93cdf4f3123d` | 與上述 main 同 tree `f6d0e6eb202ea9106a0f104f809b1528ab5c9b6f`；PM 核對 PR #1 merged 後已刪遠端分支。此處保留歷史指標。 |
+
+### 日期輔助證據
+
+以下時間只協助判讀記錄先後，不直接建立來源、發布或部署的對應關係。ZIP 時間與檔案系統時間由 PM 於 2026-12-08 提供核對結果。
+
+| 對象 | 日期證據 | 限制 |
+| --- | --- | --- |
+| ZIP 內 273 entries（含目錄） | DOS 時間共同為 `2026-10-10 20:03:14`，沒有時區；UT extra 為 Unix timestamp `1791676994`，換算台北時間 `2026-10-11 08:03:14+08:00` | DOS 與 UT 值分別保留，不擅自校正或視為相同時區的時間。所有 entry 共用時間可能來自封裝，不能視為逐檔實際修改時間。 |
+| 本機 ZIP 檔案系統 | birth／mtime 均為台北時間 `2026-10-22 00:46:46+08:00` | 可能受下載、複製或保留 metadata 的方式影響，不代表來源修改或發布時間。 |
+| V72 發布文件 | [Patch-Note](../Patch-Note.md) 日期 `2026-12-03`；文件提交 `cadc10b` 為 `2026-12-03 19:33:45+08:00` | 分別是發布文件所記日期與文件提交時間，不是已驗證的遊戲來源修改或 Sites 部署時間。 |
+
+上述 ZIP 時間記錄在日曆上早於 V72 文件日期，但仍不能證明 ZIP 的完整來源年代、程式碼標記 V64 與發布版號 V72 的映射，或檔名 v91 等於 Sites #91。完整對應仍須原始來源、歷史提交及部署記錄交叉核對。
 
 GitHub 已由 `xdxd-lab/pompompurin_little_kitchen` 更名為 [xdxd-lab/pudding_little_kitchen](https://github.com/xdxd-lab/pudding_little_kitchen)，repository ID 仍為 `1432084514`。PM 盤點更名前後的既有 11 筆歷史提交均為文件／介紹紀錄，未找到完整遊戲原始碼、tag 或 Release；本輪新文件提交不包含在這 11 筆內。
 
@@ -33,7 +45,7 @@ GitHub 已由 `xdxd-lab/pompompurin_little_kitchen` 更名為 [xdxd-lab/pudding_
 | 對象 | 本輪處置 | 理由／後續條件 |
 | --- | --- | --- |
 | V64 標記的 ZIP、253 檔來源、測試與所有原始素材 | 保留，建立 metadata 清冊 | 作可重現基準，不將它宣稱為 V72／#108 來源。 |
-| 正式 V72／#108 來源 | 待取得後再整合 | 先對照程式、資料庫 migrations、配置與素材，避免較舊來源覆蓋正式版。 |
+| 正式 V72／#108 來源 | 待取得後再整合 | 先對照程式、資料庫 migrations、配置與素材，避免未核明對應關係的來源覆蓋正式版。 |
 | 語音來源 ZIP 的 01–20 WAV | 記錄與現有音檔相同，不新增重複副本 | 逐檔 SHA256 一致；相關來源位於本機 `gemini-tts/outputs/pudding-dog-game-72-latest.zip`。 |
 | 同 ZIP 的 21–72 WAV | 保留於原專案，暫不匯入 | 缺逐句文字、角色／場景與正式版對照；數字 72 是語音批次名稱，不能當作遊戲 V72 證據。 |
 | 五個舊 GLB | 保留 | `tests/art-core-baseline.json` 固定其 SHA256；未找到產品直接引用不等於不需要。 |
@@ -54,7 +66,7 @@ GitHub 已由 `xdxd-lab/pompompurin_little_kitchen` 更名為 [xdxd-lab/pudding_
 ## 待辦與未確定項
 
 - [ ] 恢復 Sites 原始碼／版本歷史存取：`get_site` 可讀且顯示 #108 active，但 `list_site_versions` 回 `404 project_not_found`；PM 的 source credential 呼叫也同樣失敗。沒有透過其他憑證或通道繞過限制。取得權限後核對正式來源完整 SHA 與保存版本／部署的關係。
-- [ ] 定位 ZIP 註解 SHA 的 repository 與完整 commit；確認檔名 v91 是否曾指 Sites #91。查明前保持「未知」。
+- [ ] 定位 ZIP 註解 SHA 的 repository 與完整 commit，交叉核對來源修改歷史、封裝記錄、發布及部署記錄，建立程式碼標記與發布版號的對照；確認檔名 v91 是否曾指 Sites #91。日期只作輔助，不能以版號大小或共用 ZIP 時間補成完整對應；查明前保持「未知」。
 - [ ] 取得其他歷史版本、獨立原型、光照實驗、舊應用與工作樹的位置；目前只完成有範圍限制的名稱檢索，不宣稱已搜遍磁碟或雲端。
 - [ ] 逐項補素材作者、來源／參考、使用工具、權利依據、用途、版本與 hash。CSV 中未知欄位不得靠檔名、同人聲明或「原創」描述補成已確認。
 - [ ] 找回參考照片與離線 Blender source；本機 manifest 說明它們未隨 public 資產交付。
