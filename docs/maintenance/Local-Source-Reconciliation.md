@@ -1,0 +1,68 @@
+# 本機來源、版本與素材整理
+
+盤點日期：2026-12-08（Asia/Taipei）。本輪只提交文件與雜湊清冊；完整遊戲原始碼、ZIP、模型、音訊及來源照片均未加入這個文件倉庫，線上 Sites 與資料庫未更動。
+
+## 版本對照
+
+以下四種標記分開追蹤，不能互相替代。
+
+| 對象 | 已知標記 | 證據與限制 |
+| --- | --- | --- |
+| 本機來源快照的產品標記 | V64 | README 開頭、`public/index.html` 與 `public/main.js`；不是正式 V72 的完整替代來源。 |
+| 封存檔名 | `pudding-little-kitchen-v91-source.zip` | 頂層為 `pudding-little-kitchen-v91/`。v91 是檔名標記；是否對應 Sites #91 尚未證實。 |
+| ZIP 註解 | `edf2410f5d10eaa69c939b07508aeca4617f7b5f` | 實際讀到的來源指標，尚未定位其來源 repository 或 commit；不能稱作已證實的 GitHub／Sites commit。 |
+| 正式產品 | V72 | [發布紀錄](../Patch-Note.md)；PM 於本日核對公開站點首頁回傳「布丁狗的小廚房 · V72」。 |
+| Sites 平台版本 | #108 | `get_site` 回傳 active、latest_version_number=108；這項 metadata 不能取代原始碼核對。 |
+| 文件所記正式來源 | V72 `3f2cbcf`；V71 `226b860` | 來自 [Development](../Development.md)。目前只取得短 SHA 記錄，未取得對應完整遊戲來源。 |
+| V61 的基底來源記錄 | V60 `9362f18e07009e70850506ccb366fa373c84128e` | 本機 `STAGE_MANIFEST.md` 的歷史敘述，未取得該 commit 作獨立核對。 |
+| GitHub 文件基準 | main `cadc10b48ffa9129f5acd666e303143bec5f6c39` | 文件提交；不是遊戲來源提交或 Sites 部署。 |
+| 舊文件分支 | `docs/v72-release` `3d547196839fba410aa8c23b8e5c93cdf4f3123d` | 與上述 main 同 tree `f6d0e6eb202ea9106a0f104f809b1528ab5c9b6f`；PM 核對 PR #1 merged 後已刪遠端分支。此處保留歷史指標。 |
+
+GitHub 已由 `xdxd-lab/pompompurin_little_kitchen` 更名為 [xdxd-lab/pudding_little_kitchen](https://github.com/xdxd-lab/pudding_little_kitchen)，repository ID 仍為 `1432084514`。PM 盤點更名前後的既有 11 筆歷史提交均為文件／介紹紀錄，未找到完整遊戲原始碼、tag 或 Release；本輪新文件提交不包含在這 11 筆內。
+
+## 封存與完整性
+
+- ZIP 大小：12,100,551 bytes；253 個檔案，未見 `__MACOSX/` 或 `._*` AppleDouble 檔。
+- ZIP SHA256：`3c4b88593111eae4827734f61707b169cbc74c27a6a275547def273a469a6ee9`。此值只識別這個 ZIP，不代表 Sites #108 的來源。
+- 剝除 ZIP 頂層後，253 個來源檔的相對路徑、大小及 SHA256 與本機來源逐項一致。初次盤點時本機另有 PM 的 `OPEN-CBK-t3x.md`；後續新增的維護報告及隔離 checkout 不屬於 ZIP。
+- [Source-Manifest.json](Source-Manifest.json) 記錄完整 253 檔 metadata；[Asset-Inventory.csv](Asset-Inventory.csv) 列出其中 `public/assets/` 與 `public/vendor/` 共 44 檔。只刊登 metadata，沒有原始資產內容。
+- 原始來源根目錄維持無 `.git`。本輪 Git 工作位於其內的獨立 `.maintenance/docs-checkout/`，由文件型 main 建分支，未在來源根目錄 checkout main。
+
+## 保留、整合與清理
+
+| 對象 | 本輪處置 | 理由／後續條件 |
+| --- | --- | --- |
+| V64 標記的 ZIP、253 檔來源、測試與所有原始素材 | 保留，建立 metadata 清冊 | 作可重現基準，不將它宣稱為 V72／#108 來源。 |
+| 正式 V72／#108 來源 | 待取得後再整合 | 先對照程式、資料庫 migrations、配置與素材，避免較舊來源覆蓋正式版。 |
+| 語音來源 ZIP 的 01–20 WAV | 記錄與現有音檔相同，不新增重複副本 | 逐檔 SHA256 一致；相關來源位於本機 `gemini-tts/outputs/pudding-dog-game-72-latest.zip`。 |
+| 同 ZIP 的 21–72 WAV | 保留於原專案，暫不匯入 | 缺逐句文字、角色／場景與正式版對照；數字 72 是語音批次名稱，不能當作遊戲 V72 證據。 |
+| 五個舊 GLB | 保留 | `tests/art-core-baseline.json` 固定其 SHA256；未找到產品直接引用不等於不需要。 |
+| `test.mp3` | 保留 | `native-audio.js` 的 `make('test')` 透過動態路徑引用並設定預載。 |
+| 同名的其他專案圖片 | 留在原專案 | 名稱相似不證明來源或用途相同，不跨專案匯入。 |
+| 隔離測試的 node_modules、dist、.sites-runtime | 可重建，留在暫存目錄 | 不列為原始素材，不提交、不公開；本輪沒有以此理由刪除任何原始檔。 |
+
+目前選定帳號的 Sites `list_sites(include_editable=true)` 列出 9 個可列舉項目，cursor 為 null；按 title／slug 搜尋 pudding、pompompurin、little kitchen、布丁、廚房，沒有其他符合項目。此結果不涵蓋其他帳號、工作區或無權列舉的舊應用，不能證明舊 Sites 不存在。
+
+詳細搜尋範圍、依賴線索與判讀限制見 [Asset-Analysis](Asset-Analysis.md)。沒有原始資產被列為本輪可刪項目。
+
+## 建置與驗證
+
+現有專案為 Node ES modules、Three.js、esbuild 與 Worker/D1/Drizzle 架構；115 個 public 檔案在 build 時嵌入 Worker。既有指令為 `npm ci`、`npm run build`、`npm test`。不要為了基線驗證執行 `db:generate` 或任何部署／線上資料庫命令。
+
+本輪以隔離副本驗證來源快照；環境、結果與限制見 [Validation](Validation.md)。本機測試通過也不能替代正式 V72、實機或多人驗收。
+
+## 待辦與未確定項
+
+- [ ] 恢復 Sites 原始碼／版本歷史存取：`get_site` 可讀且顯示 #108 active，但 `list_site_versions` 回 `404 project_not_found`；PM 的 source credential 呼叫也同樣失敗。沒有透過其他憑證或通道繞過限制。取得權限後核對正式來源完整 SHA 與保存版本／部署的關係。
+- [ ] 定位 ZIP 註解 SHA 的 repository 與完整 commit；確認檔名 v91 是否曾指 Sites #91。查明前保持「未知」。
+- [ ] 取得其他歷史版本、獨立原型、光照實驗、舊應用與工作樹的位置；目前只完成有範圍限制的名稱檢索，不宣稱已搜遍磁碟或雲端。
+- [ ] 逐項補素材作者、來源／參考、使用工具、權利依據、用途、版本與 hash。CSV 中未知欄位不得靠檔名、同人聲明或「原創」描述補成已確認。
+- [ ] 找回參考照片與離線 Blender source；本機 manifest 說明它們未隨 public 資產交付。
+- [ ] 對照 V69–V71 北極熊語音及完整逐句文字／播放邏輯，完成逐句試聽；確認後才選擇整合額外語音。
+- [ ] 補兩台實機手機、實際剪貼簿、E/Z/X 雙人同步、雙人切場景、多人碰撞與技能中斷等驗收；既有 V71 測試問題及 V72 未改多人玩法的限制仍保留。
+- [ ] 以記錄好的 Python／Pillow 測試環境定位完整測試逾時，取得完整摘要；不能用 build 或定向通過取代全套驗收。
+- [ ] 針對隔離建置所見依賴稽核結果評估工具升級；不得以自動修復直接改動封存快照，詳見 Validation。
+
+## 素材權利與發布界線
+
+遠端 banner 為 2172×724 概念插畫，README／Credits 已標示不是實機截圖。Sanrio 非官方同人聲明不等於素材使用許可；文件倉庫的現有 Credits 也未授予額外再利用權利。GLB、PNG、WAV、MP3 的完整來源與可再散布權利尚待核實，因此本輪保留本機原始檔，公開文件只含清冊與待辦。Three.js 授權檔存在，但不能由此推定其他素材一律適用同一授權。
