@@ -1,0 +1,1287 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-08",
+  "repository": "xdxd-lab/pudding_little_kitchen",
+  "archive": {
+    "name": "pudding-little-kitchen-v91-source.zip",
+    "root_directory": "pudding-little-kitchen-v91",
+    "size_bytes": 12100551,
+    "sha256": "3c4b88593111eae4827734f61707b169cbc74c27a6a275547def273a469a6ee9",
+    "comment": "edf2410f5d10eaa69c939b07508aeca4617f7b5f",
+    "comment_status": "Unverified source hint. Not confirmed as a GitHub or Sites commit, and not proof of Sites #91."
+  },
+  "version_labels": {
+    "archive_filename": "v91",
+    "source_readme": "V64",
+    "frontend": "V64",
+    "verified_sites_version": null
+  },
+  "scope": "Metadata only for the 253 archive files. Generated docs, PM tracking, dependencies, build output and maintenance checkout excluded. No assertion of equivalence with Sites #108 / V72.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 36,
+      "sha256": "65c9cbd55e3d4c554a2baa19230e690e4818efde7b4c5f9708056c82299b3b03"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "size_bytes": 78,
+      "sha256": "c33dc6c960bad1199de9fff69543cff457ce6226c662a9994fcae83cfac87524"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 50485,
+      "sha256": "6bfef71dd8b1f4e96561b2052deaf9967c8a001babb0f6c5ba039c249c434330"
+    },
+    {
+      "path": "STAGE_MANIFEST.md",
+      "size_bytes": 4425,
+      "sha256": "50b6fe1784f71d8d0362c01e779f9e3782d8b45a4089d04a80d9bf48f20ea0ea"
+    },
+    {
+      "path": "db/schema.ts",
+      "size_bytes": 1233,
+      "sha256": "093dc82d9200d5082acc607820e785e0de57d271bae212d05c644c1de652d2bd"
+    },
+    {
+      "path": "drizzle.config.ts",
+      "size_bytes": 131,
+      "sha256": "b8f434e1a6e2b36f7a309a3ca558a6d1474639056345906fe41db2ba1b82133e"
+    },
+    {
+      "path": "drizzle/0000_lyrical_warhawk.sql",
+      "size_bytes": 945,
+      "sha256": "ad22ecd8c58efb36b0f81fb4db2707e654997a897a7d7b5a14428766171c70bf"
+    },
+    {
+      "path": "drizzle/0001_magenta_yellowjacket.sql",
+      "size_bytes": 255,
+      "sha256": "b95afb0c87a0b5ca086976d7fbef71b17763008dede00a93c8e9127132c41229"
+    },
+    {
+      "path": "drizzle/0002_peaceful_hydra.sql",
+      "size_bytes": 152,
+      "sha256": "ab57419a41ce78a3147bbc5fb28b3318d8a2006b56075c087220f1bdc4efac2f"
+    },
+    {
+      "path": "drizzle/meta/0000_snapshot.json",
+      "size_bytes": 4735,
+      "sha256": "bd8ec0bf737e50e14717a66db96b9f37c90086f9a34e5feffe2684a693567ada"
+    },
+    {
+      "path": "drizzle/meta/0001_snapshot.json",
+      "size_bytes": 5340,
+      "sha256": "1f479247c86285dfc8f96d3ddcd07d9fe8385fe7db198588f7354fe886eeba37"
+    },
+    {
+      "path": "drizzle/meta/0002_snapshot.json",
+      "size_bytes": 5746,
+      "sha256": "3873b92810b0f9a5ffbb1b711396c909ae2a150ffb619ebf17f02c44bf7840c5"
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "size_bytes": 495,
+      "sha256": "2ba8de608b5a1b423d358cb728400eb795e5a002db16fe02e49a65c39e1847ec"
+    },
+    {
+      "path": "package-lock.json",
+      "size_bytes": 35981,
+      "sha256": "3dbe4699827eeb6d4503772d95f8bc924758880304911b9fbd46ec1ebf09c060"
+    },
+    {
+      "path": "package.json",
+      "size_bytes": 264,
+      "sha256": "20b4e3fb4c09360114da1cc280433056704bb75aa2c40ce0a0cc4e1f4f065528"
+    },
+    {
+      "path": "public/academy-art-v61.js",
+      "size_bytes": 9920,
+      "sha256": "bbd4660e87f053d084844c9b9622e3396729655840ce4a12f08d0c848621caf4"
+    },
+    {
+      "path": "public/academy-audio.js",
+      "size_bytes": 6526,
+      "sha256": "cb2c2c25c7de94c1855e8518f0b2ddffe5e85d5a1557f35073828a04ed659e33"
+    },
+    {
+      "path": "public/academy-environment.js",
+      "size_bytes": 56788,
+      "sha256": "d22e36850034b8b2214a65ab5a5f736b3e8741edc6c35c4a250187341479eb0c"
+    },
+    {
+      "path": "public/academy-intro-policy.js",
+      "size_bytes": 532,
+      "sha256": "8f1af147a9ef7d551bfc136eb0f1b770c283bb64a6b087b7fb4941c077d40ea9"
+    },
+    {
+      "path": "public/academy-layout.js",
+      "size_bytes": 10456,
+      "sha256": "9c7c8ede0edb423341f983085761e56eeaa7ca3dc5aaa257fbdd4b06c3b05af8"
+    },
+    {
+      "path": "public/academy-relief-v61.js",
+      "size_bytes": 10971,
+      "sha256": "4e60961dce390cba18b8e989fad457863f744670dd0cf5628ad05ee5f3f620cb"
+    },
+    {
+      "path": "public/academy-surface-materials.js",
+      "size_bytes": 19473,
+      "sha256": "3af281ae661f9f8e104e43d37fd663b9f8e0d99a529129dfc05912ccfb849511"
+    },
+    {
+      "path": "public/ambient-feature.js",
+      "size_bytes": 335,
+      "sha256": "d216fc04a6a509ca7bbe47ec18c5c0ff35b567777986fe59885b6cdb0c99875b"
+    },
+    {
+      "path": "public/ambient-models.js",
+      "size_bytes": 15489,
+      "sha256": "64d586228b4703818829cbdfb788934fa43572607f8583ade9afa4cb68e786f5"
+    },
+    {
+      "path": "public/ambient-roaming.js",
+      "size_bytes": 4397,
+      "sha256": "6662076cfa36a450ba83088cf65e965160fe69c4e48651481b2ed1d9ef4caccc"
+    },
+    {
+      "path": "public/ambient-view.js",
+      "size_bytes": 2260,
+      "sha256": "af71279668257fea7fa137069a70350206390802bb4121484fd2ec00892fe47b"
+    },
+    {
+      "path": "public/art-integration.js",
+      "size_bytes": 3449,
+      "sha256": "f1543216d3044e7a59c95a32b4c37cdac171107ec07c5469e3a1f1d2061021f8"
+    },
+    {
+      "path": "public/assets/audio/academy-music.mp3",
+      "size_bytes": 865219,
+      "sha256": "d37ed98ddc5856bf4bbbd58b7dd1bf164343aaad878a1f4ee61b173401c80d17"
+    },
+    {
+      "path": "public/assets/audio/deathgrip.mp3",
+      "size_bytes": 21046,
+      "sha256": "fb80db71f6427238d7288f5c7e55fb08ab6737ea6261513208a96cbd918d8e67"
+    },
+    {
+      "path": "public/assets/audio/music.mp3",
+      "size_bytes": 641088,
+      "sha256": "358ad012f166020174b8eb85195b9d756fddfb0240bfba7febc3866ddb7c0c91"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/01.wav",
+      "size_bytes": 332514,
+      "sha256": "60cb791e2658abf0c9c5836c4066034d0e087abcec098259d898caeba4ad3603"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/02.wav",
+      "size_bytes": 514914,
+      "sha256": "b1067f2981c7da6c8d2cab0a032f223b7b6d0ffb77326c7f58797aec1a99d32a"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/03.wav",
+      "size_bytes": 271074,
+      "sha256": "f2326d2b4f7d203a791cc277dc264bcef7001ba494995dcaee93bcc250456b0a"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/04.wav",
+      "size_bytes": 347874,
+      "sha256": "f37f48e5025c18429cabc5c5e8d59baf097c5c75f2985e7ab375982e0dad158e"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/05.wav",
+      "size_bytes": 305634,
+      "sha256": "52d8204618d5972aef15fa23a3619c1d73fcc7c1b9696b7195fc61b0eb8f3454"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/06.wav",
+      "size_bytes": 274914,
+      "sha256": "848e717d877e2d07803f03addac39881799bec00c298ace550e1226de81609db"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/07.wav",
+      "size_bytes": 334434,
+      "sha256": "b34566b554e1b51ac6e4a969c2c5f803d44db3a391e7b2458afc966960824f7f"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/08.wav",
+      "size_bytes": 376674,
+      "sha256": "2cce6bada5468d6576f2332ab2372b507027064c0f81bbd48cfaa6712294d054"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/09.wav",
+      "size_bytes": 359394,
+      "sha256": "6a4bf6c6b62f3d2c65c1a9c80ae683f827b1e290fc447f476e660fcc89233224"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/10.wav",
+      "size_bytes": 413154,
+      "sha256": "345306cb0629f3158b7735b24d9c83fdfaf797521ed50a6d426fd112a556d47d"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/11.wav",
+      "size_bytes": 320996,
+      "sha256": "6ca1d7ca88e664a771cd51cf9e1043d1407e42e5cb56cf41d0e83238a766422a"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/12.wav",
+      "size_bytes": 332516,
+      "sha256": "2b8be2624e9c97c54237db86274b9c31cd6800d3d79c2b24586f030203ae512d"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/13.wav",
+      "size_bytes": 370916,
+      "sha256": "357a4bf31346532c2b777bf8dccd2da5c1947331078c676c4814ebee60590a12"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/14.wav",
+      "size_bytes": 374756,
+      "sha256": "26c0520ff66eebcd86da4ae2b222827285f37757739537ea5ae41cbacbbdb4ca"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/15.wav",
+      "size_bytes": 438116,
+      "sha256": "2dcf8bd6ee57178274d1255c0f7845d662b1ce252acb4ffef1201ce6846190bf"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/16.wav",
+      "size_bytes": 424676,
+      "sha256": "53a2d3acd33135a92eb234479de38a35ec8f6fbb78bd68b77baa482c49c547d1"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/17.wav",
+      "size_bytes": 449636,
+      "sha256": "1f212bd97170642d2972bd7042ad6e79608e270140ad7e3f60ffe0dfd9835302"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/18.wav",
+      "size_bytes": 263396,
+      "sha256": "7c7553b5ffbc0e6a080f7f8a2efa2a3cdb511be23d7e60f4ef2b1b1e0192976c"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/19.wav",
+      "size_bytes": 461156,
+      "sha256": "2d477a7203a51b2c1153389c2215dad6baa16f31d9ffddfe17404ac3a714a7a2"
+    },
+    {
+      "path": "public/assets/audio/pompompurin/20.wav",
+      "size_bytes": 393956,
+      "sha256": "4a4308b7060373029f6b9cc1a3efd848cfed8c38f7f0cabfe266bd21d98ed7c5"
+    },
+    {
+      "path": "public/assets/audio/shockwave.mp3",
+      "size_bytes": 12269,
+      "sha256": "3ff6e7c47638bc98f9b0ba41c6f25823d1684e998920476fa727755777270a9e"
+    },
+    {
+      "path": "public/assets/audio/test.mp3",
+      "size_bytes": 8821,
+      "sha256": "60ea4a790bf2c6bfc268e8d279673323703be3928d26cd40d21de1c325bde889"
+    },
+    {
+      "path": "public/assets/kitchen-art-v61/paper-mobile.png",
+      "size_bytes": 76393,
+      "sha256": "0c21bddde9b057dc70944a39f886189c4136427dcd1f269fdc4d15c794f079fe"
+    },
+    {
+      "path": "public/assets/kitchen-art-v61/tile-mobile.png",
+      "size_bytes": 122730,
+      "sha256": "797ae9d5a431bd976c16592bfee42bb5ab2ad3a0ccbf68b4afbbf43b5b5d8f3a"
+    },
+    {
+      "path": "public/assets/polar-bear-dome-v2.glb",
+      "size_bytes": 830348,
+      "sha256": "b21c34e6c80e07c028fd40ade7d5e1872530b25165080ef58942809c30c81f6e"
+    },
+    {
+      "path": "public/assets/polar-bear-faces-v42.json",
+      "size_bytes": 2849955,
+      "sha256": "10d4e490e23dd71c8f19e0b5e0d653c690c7dfc0e596d8c55c4cba2166625e18"
+    },
+    {
+      "path": "public/assets/polar-bear-round-lower-v3.glb",
+      "size_bytes": 637052,
+      "sha256": "a8f986c564863fde247d69fef1b7beac70e32b206401472a5f0d62474b82dbc0"
+    },
+    {
+      "path": "public/assets/polar-bear-v1.glb",
+      "size_bytes": 747280,
+      "sha256": "d7ffbfb2c0045c1245686a712d935f5889d5acefe3c9aeef1d885aeb4dcbe34a"
+    },
+    {
+      "path": "public/assets/pompompurin-egg-asterisk-v3.glb",
+      "size_bytes": 714512,
+      "sha256": "44cdd77b33751688d65215ce3587cbdc25ce04559f0c7ac6e3f1a08a4334c138"
+    },
+    {
+      "path": "public/assets/pompompurin-faces-v42.json",
+      "size_bytes": 1116533,
+      "sha256": "1b67861bda57ae3b93a4f2236bd2e7c7a4149cba726044ecd05c3b60bcf571a1"
+    },
+    {
+      "path": "public/assets/pompompurin-round-v2.glb",
+      "size_bytes": 704212,
+      "sha256": "4d57a0ac3867c2d230126baf5be0e57631131f09a1ece46dc7bbb5595164c699"
+    },
+    {
+      "path": "public/assets/pompompurin.glb",
+      "size_bytes": 704336,
+      "sha256": "fe52f0d52b596468776a98a4b20a792be78e7ea115d25cf76b321e7c2c21788c"
+    },
+    {
+      "path": "public/assets/surprised-round-v2.glb",
+      "size_bytes": 430328,
+      "sha256": "3719c8773bc7339e1ff791a3bbd4949af2fd2d46886acff091103bc58f99875b"
+    },
+    {
+      "path": "public/assets/surprised.glb",
+      "size_bytes": 429928,
+      "sha256": "4a738fbff71e43ff4bee2eb090f60a316fcf89af3c219f2b1d66c71d5eb52306"
+    },
+    {
+      "path": "public/audio-gesture.js",
+      "size_bytes": 766,
+      "sha256": "8e8065d0047f86fea024c6aa122ab71d41f644d4c121b7dc4ecf55ceca600c8f"
+    },
+    {
+      "path": "public/audio-integration.js",
+      "size_bytes": 4872,
+      "sha256": "ef2daf494a4bb244e3a9b37e4e9aba63c81ed6917142f8c45077643e9b5e1e22"
+    },
+    {
+      "path": "public/audio-output-check.js",
+      "size_bytes": 1755,
+      "sha256": "fdf9bd472da8f21c91b87e00577698ed574e6735465fa9c0dab854cde5916ee0"
+    },
+    {
+      "path": "public/audio-render-worker.js",
+      "size_bytes": 377,
+      "sha256": "a96de690ab08add9621602c1f9b10f9224cadc156414100c20b63f9acd71fadf"
+    },
+    {
+      "path": "public/avatar-resources.js",
+      "size_bytes": 1302,
+      "sha256": "c61b46e9eab08408d317177a9d408c9fd2cef87231249da869fd682ee447bd3e"
+    },
+    {
+      "path": "public/batch-environment.js",
+      "size_bytes": 1458,
+      "sha256": "ef7e0d86c1d79e8f98853afca7f7a3c46c73ca3841943eb8b348d80944a0fca7"
+    },
+    {
+      "path": "public/character-avatar.js",
+      "size_bytes": 3024,
+      "sha256": "bfa5836333f9ab98f2329a328235357f1ab9b87abdd8dc4b2e897b0982dd86bc"
+    },
+    {
+      "path": "public/character-expressions.js",
+      "size_bytes": 2487,
+      "sha256": "fea3e9693cb76b2f2f2c21b13c074f386c68215123c8a8a5eb1442430c06bdd3"
+    },
+    {
+      "path": "public/character-registry.js",
+      "size_bytes": 921,
+      "sha256": "fd824c40cb5f00f6407122957e82b7bbb7e5c8805ac5db6c24b98d669c9a6d28"
+    },
+    {
+      "path": "public/client-prediction.js",
+      "size_bytes": 4015,
+      "sha256": "d6ae5a027c6769c6920df1ce4fe12b89cca603199ba01a44c9c2811d9f21236c"
+    },
+    {
+      "path": "public/collision-reactions.js",
+      "size_bytes": 1459,
+      "sha256": "36cceb90c5e6fcf324206aa58e0d30392114f7ab2e82ef8d0a19565ea0b5a01c"
+    },
+    {
+      "path": "public/command-timeline.js",
+      "size_bytes": 5320,
+      "sha256": "d5701d379a05a17db2122b13425351513683afba5f26932033704906ddea2007"
+    },
+    {
+      "path": "public/environment.js",
+      "size_bytes": 16213,
+      "sha256": "03baa86c425f31453b876cc0131264c67388adebd42b6a8a921e59b8e92cc6bf"
+    },
+    {
+      "path": "public/floating-joystick.js",
+      "size_bytes": 7296,
+      "sha256": "cfa0850d0c9db691f208cc96bf711a7cebe8225a152480f6e38ffb45af14c74b"
+    },
+    {
+      "path": "public/furniture-view.js",
+      "size_bytes": 2140,
+      "sha256": "947b8380fbf0b5fbd60c4aa04f2f6f37c4f102652b243f44759a2f0e6f62206b"
+    },
+    {
+      "path": "public/held-skill-input.js",
+      "size_bytes": 831,
+      "sha256": "d2ff0379eea478ae115440ba5a8610f81a09d4808fd2c9260cbd3b347375f7c0"
+    },
+    {
+      "path": "public/index.html",
+      "size_bytes": 13850,
+      "sha256": "7f9367464c26eef87149eb4cbca45f4896925191e67bc31f40baa8579389e58f"
+    },
+    {
+      "path": "public/input-replay.js",
+      "size_bytes": 38510,
+      "sha256": "fe2ca3d549827fe127a4968cabe6a876d583b6305f9c47a7791702a0aeafa8e6"
+    },
+    {
+      "path": "public/join-integration.js",
+      "size_bytes": 3245,
+      "sha256": "84d29d4d42547b08f311ceb2aa18f894bddd0f8ec6568996dc93ae43f69132c7"
+    },
+    {
+      "path": "public/jump-motion.js",
+      "size_bytes": 1244,
+      "sha256": "f1eeed60899047683c1342d7710f85cc1ec5ca884c3c190adc2b7cd1d2baedfa"
+    },
+    {
+      "path": "public/kitchen-art-v61.js",
+      "size_bytes": 13669,
+      "sha256": "f008440407b994d9aedb44a72b89fc90cd9b3066b0c8e6b1cbb17d1db9c7230d"
+    },
+    {
+      "path": "public/kitchen-audio.js",
+      "size_bytes": 25003,
+      "sha256": "fecbba089d81d925d4ca9c5346ddd002eff0f2c472e3db69a89c05146f1c6f45"
+    },
+    {
+      "path": "public/main.js",
+      "size_bytes": 83796,
+      "sha256": "cccd65dbe8eb7ab97da5b910c2185d96ad1e85e2f60e3d09c40a7580aadb8f09"
+    },
+    {
+      "path": "public/multiplayer.js",
+      "size_bytes": 21357,
+      "sha256": "dcf299212a9f3a68240ef317f90bba9787b69d7fc511bc201008830f50f9e44d"
+    },
+    {
+      "path": "public/native-audio.js",
+      "size_bytes": 6388,
+      "sha256": "201f0888d6ca379cc27137b087fb3d68b10a00d986d8dd80f59ab475dc0bb83c"
+    },
+    {
+      "path": "public/outside-dismiss.js",
+      "size_bytes": 1465,
+      "sha256": "1f8eaaa370ed544f52307612985df9bcb037cfae4cc1509f3f2895158736862f"
+    },
+    {
+      "path": "public/polar-bear-face.js",
+      "size_bytes": 9040,
+      "sha256": "b58399475dd57a3a2acffba7da16d616c6ae38ef09215761bd50bd5c354ed6fd"
+    },
+    {
+      "path": "public/polar-dialogue.js",
+      "size_bytes": 3585,
+      "sha256": "f63227e5dbb20671c9ab17651c2ce8a9646722075940760c5b1e6be3efe25723"
+    },
+    {
+      "path": "public/pompompurin-face.js",
+      "size_bytes": 6013,
+      "sha256": "4ea7a50c35377b46f6eec7f3f99131b692e004c7296470dfab4b262ce7af707b"
+    },
+    {
+      "path": "public/proximity-dialogue.js",
+      "size_bytes": 8054,
+      "sha256": "0aa4faeb714d00293e249b37ca1319d871aa355cd9324d780b0a995a86057207"
+    },
+    {
+      "path": "public/recorded-dialogue.js",
+      "size_bytes": 9774,
+      "sha256": "88615b71667633c18b3cfaad4bceb9ce74bffe48392e90e36b99dd309dcde7d9"
+    },
+    {
+      "path": "public/reference-props.js",
+      "size_bytes": 14977,
+      "sha256": "8d0ccd76a02dd1414f90f0df4960a6579359f662133bb8fd7fb26f2ba1de473c"
+    },
+    {
+      "path": "public/render-quality.js",
+      "size_bytes": 1452,
+      "sha256": "3660543b01aef556490aef247f29be63090453cd5c260f7d492fee65791eaa33"
+    },
+    {
+      "path": "public/replay-coordinator.js",
+      "size_bytes": 6462,
+      "sha256": "12cb0cd1399526e891a1dcd66c0f13fa27a0dd773b376a206bcedb3d810171c9"
+    },
+    {
+      "path": "public/replay-integration.js",
+      "size_bytes": 5000,
+      "sha256": "1bed0587527ec36eae67c69465e80d7815deec3dd895018dbf628d305a0ab665"
+    },
+    {
+      "path": "public/replay-worker-runtime.js",
+      "size_bytes": 2685,
+      "sha256": "27def952c05b45ca73ed27139e8682d88139af7843b832038ac4a1cc7c72ae49"
+    },
+    {
+      "path": "public/replay-worker.js",
+      "size_bytes": 205,
+      "sha256": "6f859712d2ba088e61e8a3d1425a4fe53623ec472e19e8d39f9a4a583410a517"
+    },
+    {
+      "path": "public/responsive-check.html",
+      "size_bytes": 512,
+      "sha256": "e5c29a49192f6bff7072361ee9448c0b7fab4198eafb2bf67dff06e91e4f20a6"
+    },
+    {
+      "path": "public/return-pose-gate.js",
+      "size_bytes": 2143,
+      "sha256": "a5065f79a59efc2482fc90f72a9c11773c36476a8614a113bee19d236732cda6"
+    },
+    {
+      "path": "public/runtime-health.js",
+      "size_bytes": 1761,
+      "sha256": "829cc6a60c4a97418e1e31db9524acf478f53ea7ea6898ef662982e1fd3bca7c"
+    },
+    {
+      "path": "public/scene-art-metrics.js",
+      "size_bytes": 1666,
+      "sha256": "123c68b79e9f9ed7c0ea5220321d7e9aa21ad7611d3ee3eed533e2f2ba68f992"
+    },
+    {
+      "path": "public/scene-lighting.js",
+      "size_bytes": 998,
+      "sha256": "5a2fc6b0e7f571fd139f8c8e07fbd623d72030bcec5ba7b86e758d9296a31928"
+    },
+    {
+      "path": "public/scene-registry.js",
+      "size_bytes": 3468,
+      "sha256": "4535c0c2d91c09217929aa8ce914f0b75c740e120d34d88eee46d8978d915f4d"
+    },
+    {
+      "path": "public/skill-effects.js",
+      "size_bytes": 14512,
+      "sha256": "4d32a56149318bdc3c1af910eee4fc9c5805b05df9d5b6fb8ec4fc18443893e0"
+    },
+    {
+      "path": "public/skill-feedback.js",
+      "size_bytes": 1218,
+      "sha256": "972bcf469df7612c14d797a498fa61eb46447e882be3f957e9da26ab69b156db"
+    },
+    {
+      "path": "public/skill-hud.js",
+      "size_bytes": 7463,
+      "sha256": "a7d54cb16bfaeefaac38e015817cd8a4251c4edcf2c84879160e240415cdf7d0"
+    },
+    {
+      "path": "public/skill-integration.js",
+      "size_bytes": 4410,
+      "sha256": "e486e85b7e8f1bed418c8bb2b48bdf08dff97d3f2e75141a120bac6e31229b83"
+    },
+    {
+      "path": "public/skill-timing.js",
+      "size_bytes": 5170,
+      "sha256": "e7e4ed552a77190021000461c692c9c166c29a7540d507120c65feef64974739"
+    },
+    {
+      "path": "public/skill-world.js",
+      "size_bytes": 44873,
+      "sha256": "e6de14c1280268391eb18c44db3bd1aad3175b6ea445d39851c932df48d23de2"
+    },
+    {
+      "path": "public/snow-environment.js",
+      "size_bytes": 14141,
+      "sha256": "fe2e9fe560e77777fdd256c3f98ba02b17c7bc05d1b003a6c53ee15b90ad8bb9"
+    },
+    {
+      "path": "public/snow-layout.js",
+      "size_bytes": 4938,
+      "sha256": "cf3e6f5073d07ce4fa0503da335327646d6cbcccf4f814eb34bfc92921dadfa4"
+    },
+    {
+      "path": "public/snowhouse-surface-details.js",
+      "size_bytes": 16380,
+      "sha256": "df052a013d6ef9535a17f2d1175ebfa4b58e94f84a97e00734ac4cca1a104279"
+    },
+    {
+      "path": "public/software-renderer.js",
+      "size_bytes": 8222,
+      "sha256": "22d02a68b55e4f75d333ecf3effefecddedf319e7dc8d39c583cfba935cac1fc"
+    },
+    {
+      "path": "public/software-textures.js",
+      "size_bytes": 2442,
+      "sha256": "a919096e0eeac4d294256a26fc55f9f99dd5fa3ee5cdb1eeccf2a885081deee1"
+    },
+    {
+      "path": "public/style.css",
+      "size_bytes": 27793,
+      "sha256": "12a53a4ece021ec1bdd32f35af465303c80edcee6e8547721eb639f55bfe53b4"
+    },
+    {
+      "path": "public/touch-integration.js",
+      "size_bytes": 3269,
+      "sha256": "5a906720c65aa37a717c6fb5f745b2a1a4ba1206d1ce5bb306fdaffe9dae1450"
+    },
+    {
+      "path": "public/traversal-physics.js",
+      "size_bytes": 4921,
+      "sha256": "044abf2ab2e8b4ba2f2fd8b89b386148080cc671126ff33c4001481a55187000"
+    },
+    {
+      "path": "public/vendor/THREE-LICENSE.txt",
+      "size_bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "public/vendor/addons/geometries/RoundedBoxGeometry.js",
+      "size_bytes": 6470,
+      "sha256": "c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3"
+    },
+    {
+      "path": "public/vendor/addons/loaders/GLTFLoader.js",
+      "size_bytes": 117570,
+      "sha256": "131c0f78c01d19368ae495caa65b3adaa10487810a36a05bb5901b769a35ac16"
+    },
+    {
+      "path": "public/vendor/addons/utils/BufferGeometryUtils.js",
+      "size_bytes": 37712,
+      "sha256": "9fb63427ce6641fa14fd0baff9cc4d1b5f9c3d85fd084bf2e90e803c44ec1797"
+    },
+    {
+      "path": "public/vendor/addons/utils/SkeletonUtils.js",
+      "size_bytes": 11535,
+      "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
+    },
+    {
+      "path": "public/vendor/three.core.js",
+      "size_bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "public/vendor/three.module.js",
+      "size_bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    },
+    {
+      "path": "public/world-layout.js",
+      "size_bytes": 5840,
+      "sha256": "580b68877b84c2cc14b80aa5a62cb72ebcd7c3979737d6386139fa6f984ee2c4"
+    },
+    {
+      "path": "public/world-presentation.js",
+      "size_bytes": 8634,
+      "sha256": "eaf171abf84fed875e5b7ca56602a0b4415dc7591bc809bea84c6d1c1f08c6f4"
+    },
+    {
+      "path": "scripts/bake-character-faces.mjs",
+      "size_bytes": 1838,
+      "sha256": "df59d2d813c2dc1f8c949ff7eca47032d322b6a7d5d27a35f204f529b619a179"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "size_bytes": 1537,
+      "sha256": "fc2e1e7ed2ba985d65073aaa272e00f0ea926c2f169304286f688d1d99cd2e76"
+    },
+    {
+      "path": "scripts/render-audio-assets.mjs",
+      "size_bytes": 1479,
+      "sha256": "a24573b3c36d51631ad224a1ce6561661624921de357eb071bff27f78533e61e"
+    },
+    {
+      "path": "scripts/validate-character-faces.mjs",
+      "size_bytes": 865,
+      "sha256": "b19caf7f790ad79c53e764266d5d2ab260bae050781950e6772abc9d7ca32a92"
+    },
+    {
+      "path": "server/room-access.js",
+      "size_bytes": 407,
+      "sha256": "e18e646aa56d51ae6448ec630cf02e0f068df4ebf278a6f49f0bd6ffbb6f72b2"
+    },
+    {
+      "path": "server/room-store.js",
+      "size_bytes": 4565,
+      "sha256": "00fd71abe38538a6edcffaa083208bb7a5daffdecac9583a92846006ee696367"
+    },
+    {
+      "path": "server/room-timeline.js",
+      "size_bytes": 19817,
+      "sha256": "f04554010060cc44230745054f160ce6d3b5cf3342e194c0c45fede7e89fcc28"
+    },
+    {
+      "path": "server/worker.js",
+      "size_bytes": 10347,
+      "sha256": "098ea259fe8da4235145b52455fc922b4017aa7ed4c459b7ff13c404c07ca2c4"
+    },
+    {
+      "path": "server/world-store.js",
+      "size_bytes": 5335,
+      "sha256": "ccb093dd8c5c04dedb3591f1d4f8bdf8286a45bd3c423d2bec44da8b7e2cf0f3"
+    },
+    {
+      "path": "tests/academy-detail-check.mjs",
+      "size_bytes": 1861,
+      "sha256": "6165e41544ce3a77d8f22d0d3508c126e7d8774289c34559b38a25a6ead9ae93"
+    },
+    {
+      "path": "tests/academy-intro-policy.test.mjs",
+      "size_bytes": 3040,
+      "sha256": "ce8768dbeff6b165c29204497a38e37296f7e7c3a9730a287ec3c389b4e0d170"
+    },
+    {
+      "path": "tests/academy-surfaces-check.mjs",
+      "size_bytes": 1679,
+      "sha256": "f3c3125e7f0e9beab9928da1a13cc75ff1fbf211e1c2748084f694377cf1898a"
+    },
+    {
+      "path": "tests/academy.test.mjs",
+      "size_bytes": 6662,
+      "sha256": "1eb0bec5f755024ff76b26097a2a44f305ea78328efdb8d7006ff668a7be3988"
+    },
+    {
+      "path": "tests/ambient-disabled.test.mjs",
+      "size_bytes": 960,
+      "sha256": "04409546030540e82fca9cfaa4b50d693a0023b96ef8521af9bae62b84504959"
+    },
+    {
+      "path": "tests/ambient-roaming.test.mjs",
+      "size_bytes": 3376,
+      "sha256": "65bc277afcee4b9fed893dad199ff79bec90e40bf5e9ad5fe3a7fd3fc878a777"
+    },
+    {
+      "path": "tests/ambient-view-check.mjs",
+      "size_bytes": 2156,
+      "sha256": "387cc40c9532cad1120467ff8e4115959d486f70ff6fd06d72d7be73c8d1df07"
+    },
+    {
+      "path": "tests/ambient-view.test.mjs",
+      "size_bytes": 403,
+      "sha256": "90fde3be11eb607b9db0d61a6ee990832e90a93789fad3fa7acf66c1467957f8"
+    },
+    {
+      "path": "tests/art-core-baseline.json",
+      "size_bytes": 3426,
+      "sha256": "36032bd396bdce6a4d477fa994039851f538a09eb50ed3c6855d4868e4bcfb19"
+    },
+    {
+      "path": "tests/art-image-decode.mjs",
+      "size_bytes": 2161,
+      "sha256": "b232fbb4396a44262254929d8a3902a05b5bf08cc57c75a836cd29f2a4a97a70"
+    },
+    {
+      "path": "tests/art-preservation.test.mjs",
+      "size_bytes": 652,
+      "sha256": "1a614a4a0674d4c37d7a7d6d560408284220fd736132dd32b0417d25eae9e266"
+    },
+    {
+      "path": "tests/audio-gesture.test.mjs",
+      "size_bytes": 5059,
+      "sha256": "ba64fe72a061b7953cac57126c44a8c551716113cf391a836a4c8f4164251ea4"
+    },
+    {
+      "path": "tests/audio.test.mjs",
+      "size_bytes": 10544,
+      "sha256": "9776c11a79db340c24f9bb9bfc53d3af22a2370a4662fdcd9be0758a6f5537de"
+    },
+    {
+      "path": "tests/authoritative-world.test.mjs",
+      "size_bytes": 13704,
+      "sha256": "24d49a749d0d879a315d9c267f9a6b8a79b789f022d4045d355fc47fa69cb303"
+    },
+    {
+      "path": "tests/avatar-lifecycle-check.mjs",
+      "size_bytes": 4450,
+      "sha256": "73bfa296e17b7f3c39d7128aba37cff2d74197d052611729e0b6ca6d009265e2"
+    },
+    {
+      "path": "tests/avatars-check.mjs",
+      "size_bytes": 2118,
+      "sha256": "44df16f8de3879bb6f5b21c37b2538334fc157e74f639b92d06097458fdbf930"
+    },
+    {
+      "path": "tests/baked-faces-check.mjs",
+      "size_bytes": 3196,
+      "sha256": "e2820e9295b7921a90541ad454d7f3038475b35cf4f1645e032caf8a19ae55df"
+    },
+    {
+      "path": "tests/camera-controls-check.mjs",
+      "size_bytes": 5998,
+      "sha256": "aa8f5947411a543267efa9563201ef5637e01c53bc3f5930cba56449c7ae3b5f"
+    },
+    {
+      "path": "tests/camera-framing-check.mjs",
+      "size_bytes": 17152,
+      "sha256": "d23cb302be0cad5994e509c7bb4d086ab4774eb14e6e95196131c5544de7d8ef"
+    },
+    {
+      "path": "tests/camera-framing.test.mjs",
+      "size_bytes": 820,
+      "sha256": "5db1b8f592270b5b4b1b6c34630dc377953108f777d6f8b71f94ecfe5d11e96d"
+    },
+    {
+      "path": "tests/client-prediction.test.mjs",
+      "size_bytes": 6866,
+      "sha256": "870cea4fd8b0260acd49b8be7639f5276730a20eac8fd2f42dab6b247e99f315"
+    },
+    {
+      "path": "tests/dialogue.test.mjs",
+      "size_bytes": 1047,
+      "sha256": "c15dc62c6892f924e74bb427589bc1b9a83a925a700b9770350dfbaaab7fa288"
+    },
+    {
+      "path": "tests/expressions.test.mjs",
+      "size_bytes": 3858,
+      "sha256": "3d511526d810700aaacd733e7930089c83ea048530d8b033c32d2eef3795beb8"
+    },
+    {
+      "path": "tests/face-geometry-check.mjs",
+      "size_bytes": 2832,
+      "sha256": "5c41539e3ef1d5169bddcb5bb78d20ec22ccc1fa2ecf4e51e14e15cdc107f095"
+    },
+    {
+      "path": "tests/fixtures/recorded-dialogue-batch-11-20.json",
+      "size_bytes": 2130,
+      "sha256": "40e26a344d2b3ab1cdeb9280e1e304da796e88c6f92cacaf138641304ab962bf"
+    },
+    {
+      "path": "tests/fixtures/stage1-input-replay.js",
+      "size_bytes": 18100,
+      "sha256": "1bb906c39c009f21aabf4c4b9b065c512b801e00a99ebc1c0db9b8f46bb79807"
+    },
+    {
+      "path": "tests/fixtures/stage2-multiplayer.js",
+      "size_bytes": 13775,
+      "sha256": "cbf1033506ddd0a2e6769af2ec37a1f8ed6efe7168918a4bdfa8dcfdd9afd104"
+    },
+    {
+      "path": "tests/fixtures/stage5-input-replay.js",
+      "size_bytes": 26749,
+      "sha256": "70801aba2d0cf1779453aaf2a23617173a7b9a5fb4ffd0c24d3a42924ed192ae"
+    },
+    {
+      "path": "tests/fixtures/stage5-skill-world.js",
+      "size_bytes": 44529,
+      "sha256": "5e386c2b6b375cf746763c8d6734dc2dc2ab40b59d023c2437f36fe7393354cc"
+    },
+    {
+      "path": "tests/floating-joystick.test.mjs",
+      "size_bytes": 19313,
+      "sha256": "fb3ef677851aed654857a41c4062a15bdf6bc84a1af3e12c61089990668b4e5d"
+    },
+    {
+      "path": "tests/four-pull-effects-check.mjs",
+      "size_bytes": 1173,
+      "sha256": "ac7acaf4949c5c19db75aba27d3df3b52d4aebd5cad8d35d8bec9be9f625f965"
+    },
+    {
+      "path": "tests/four-pull-effects.test.mjs",
+      "size_bytes": 434,
+      "sha256": "34073fe88cbbf7afc3e1da61bc6b5a002acad4bc56d20c366b570b1766f2e8c7"
+    },
+    {
+      "path": "tests/four-skills-d1.test.mjs",
+      "size_bytes": 8722,
+      "sha256": "460edebfe5d79333745f05196f3a244211927403f1c35d3fe67fb36d023e2b7d"
+    },
+    {
+      "path": "tests/four-skills.test.mjs",
+      "size_bytes": 12529,
+      "sha256": "3704a1045ddee494cbdd70be58b3426bddfc321839bd447c386740a6e85294ae"
+    },
+    {
+      "path": "tests/furniture-view-check.mjs",
+      "size_bytes": 2308,
+      "sha256": "994864ec787ce794e384b87ae22b896a5b079d92b6b25fcb47d826815dc3ec16"
+    },
+    {
+      "path": "tests/helpers/transport-scheduler.mjs",
+      "size_bytes": 6259,
+      "sha256": "4b246fc70869bcc8c9a63f734b4a952bc01e8c731fc47b90ecb5bac293491ebd"
+    },
+    {
+      "path": "tests/jump.test.mjs",
+      "size_bytes": 621,
+      "sha256": "43e29767d8951e7cca2f5070ba7d9e4f9375845d93f79d5435323204f128263f"
+    },
+    {
+      "path": "tests/layout-check.mjs",
+      "size_bytes": 2712,
+      "sha256": "cc31211beb8d12344f29a10a32989a25bf9791ca02d71d9636e52a98a1558624"
+    },
+    {
+      "path": "tests/levitation-network.test.mjs",
+      "size_bytes": 7089,
+      "sha256": "44c9f546bfc206e1429ca3214bb9261fc5b177dff582e1abd8a301c43071f90d"
+    },
+    {
+      "path": "tests/levitation.test.mjs",
+      "size_bytes": 11501,
+      "sha256": "940767eeea4d9db8f2c8ab6971db35b6c54eedc69915a6d322aa75b831cc1d72"
+    },
+    {
+      "path": "tests/multiplayer.test.mjs",
+      "size_bytes": 2630,
+      "sha256": "a1192eee5b2d054d3dcc08035242a97a0f9166e985bb3273d1b45ae7b09aa59a"
+    },
+    {
+      "path": "tests/native-audio.test.mjs",
+      "size_bytes": 3740,
+      "sha256": "6b10ad0256edbf2d3583ec7216ff186bf479918ac66bf86c505d33b4c3e42455"
+    },
+    {
+      "path": "tests/outside-dismiss.test.mjs",
+      "size_bytes": 2366,
+      "sha256": "468ceea8bc14d83a1d3f2ea4ae1dcb38a42865e6d848b7790c09a5945fc60703"
+    },
+    {
+      "path": "tests/recorded-dialogue-batch-11-20.test.mjs",
+      "size_bytes": 3448,
+      "sha256": "e871e59cf711be6d5b56128c8fe8d03891f89276fa7b4335749b62189621864a"
+    },
+    {
+      "path": "tests/recorded-dialogue-timing.test.mjs",
+      "size_bytes": 8844,
+      "sha256": "b8e2450877c18b33f76271f27b0e6dd6ebd0995abfa82e4215541a3dff26fc10"
+    },
+    {
+      "path": "tests/recorded-dialogue.test.mjs",
+      "size_bytes": 4442,
+      "sha256": "9d575eeb1381fa01ecc8d44d236fb3a5708b231e201c72775fbeea1c9ea0f485"
+    },
+    {
+      "path": "tests/render-quality.test.mjs",
+      "size_bytes": 2460,
+      "sha256": "798ba5145ce41a8a9fb40556a32b9d831b44c0f1810bbc9cc85cfdd8af0c0e64"
+    },
+    {
+      "path": "tests/room-cutoff.test.mjs",
+      "size_bytes": 3380,
+      "sha256": "08220154e9bdc6145206586784af4f85e1ba681a58f8440ff64e604614919834"
+    },
+    {
+      "path": "tests/runtime-safety.test.mjs",
+      "size_bytes": 2840,
+      "sha256": "7a3d4438550a078594c6f6ab9bf78403a2ef1d02df9107fd5798a90890a7af96"
+    },
+    {
+      "path": "tests/scene-art-check.mjs",
+      "size_bytes": 5534,
+      "sha256": "19bdc4b2695456a35c8894acdd724fd5bde0da2d8c3cdd730bfb4466898e57ea"
+    },
+    {
+      "path": "tests/scene-art.test.mjs",
+      "size_bytes": 494,
+      "sha256": "270dd73b6090d6c1eb17fa754c16ba800ccbd36e86a33c3ba1f4ea67873f8998"
+    },
+    {
+      "path": "tests/scene-switch-stress.test.mjs",
+      "size_bytes": 10059,
+      "sha256": "1aaa337a85776806dbfec3a58e9fa5c4eff488eb273b1b679c893eaa324df916"
+    },
+    {
+      "path": "tests/scenes.test.mjs",
+      "size_bytes": 7914,
+      "sha256": "6ad441962000a26ca36f23567ae29d9a898be14c18eeff21bb854e9f69f71b28"
+    },
+    {
+      "path": "tests/skill-effects-check.mjs",
+      "size_bytes": 6663,
+      "sha256": "be06e525c7ca846cfb145a2e7bc60a15805a2aa0874c46fba8c4523df9b5bd50"
+    },
+    {
+      "path": "tests/skill-handoff.test.mjs",
+      "size_bytes": 10359,
+      "sha256": "39c6c78b248c23b9bf762f46afe32499294c6c09d92578fc730e7ad2c5e18da0"
+    },
+    {
+      "path": "tests/skill-hud.test.mjs",
+      "size_bytes": 16498,
+      "sha256": "1f37521d7abcc7f0a768d4aa353b48d98d24571357c110a01f431fb93c185dca"
+    },
+    {
+      "path": "tests/skill-world.test.mjs",
+      "size_bytes": 14554,
+      "sha256": "0f7991dd1ac1f81ea42233709ef7caba762fbc4bb7c016e0f4d276f85673e9ab"
+    },
+    {
+      "path": "tests/smooth-lift-platform.test.mjs",
+      "size_bytes": 9401,
+      "sha256": "b1a83928d01946819fdcfb6a4c03a3f37043f2904b65d52866c17f7c447a6770"
+    },
+    {
+      "path": "tests/snow-environment-check.mjs",
+      "size_bytes": 4164,
+      "sha256": "2b9310afb5a0ce0e8f72093c2294e807efab6e0781f99688842c725cd1d2ba64"
+    },
+    {
+      "path": "tests/software-resolution-check.mjs",
+      "size_bytes": 1962,
+      "sha256": "1fef5685b3ab1ad18d80499763324e4ba026f0f1c0a098e13d142c104c3b2b02"
+    },
+    {
+      "path": "tests/software-texture-check.mjs",
+      "size_bytes": 3354,
+      "sha256": "2cf7e210338f18e02e766a59987801c2d338bcd6629958f9293b52c321f65e68"
+    },
+    {
+      "path": "tests/software-texture.test.mjs",
+      "size_bytes": 633,
+      "sha256": "32b638240f923e97df772d307787f3b0e97b573daa1cb6084400751641203975"
+    },
+    {
+      "path": "tests/sql-clock.mjs",
+      "size_bytes": 429,
+      "sha256": "261234007e095bc91d4af899437134f50fcdd1001f2372da1c9551dd424d52ad"
+    },
+    {
+      "path": "tests/stage1-authority.test.mjs",
+      "size_bytes": 25248,
+      "sha256": "686e99ad68ddc04307ed1a09220b4414b8e6ec822358946d592c81ed36081f09"
+    },
+    {
+      "path": "tests/stage1-cancel-clock.test.mjs",
+      "size_bytes": 2927,
+      "sha256": "6866cf2513f5464d05728967c3b9f4cf9fe2d573f86b9193c7f0e60101df2a36"
+    },
+    {
+      "path": "tests/stage1-client-clock.test.mjs",
+      "size_bytes": 6472,
+      "sha256": "b45f76aa48b4144fc696c1ba2783dfbbbfb8633cb29be6e8bd075582d4ad5dee"
+    },
+    {
+      "path": "tests/stage1-client-replay.test.mjs",
+      "size_bytes": 7874,
+      "sha256": "ca6e0a440d62fbcfc29dced4b6059994be7f77aca6958cd0b2391d209304388a"
+    },
+    {
+      "path": "tests/stage1-client-transport.test.mjs",
+      "size_bytes": 9334,
+      "sha256": "e66750a88404c68a18ec0083862a23b8c165c05a7592f315185b1866796f46de"
+    },
+    {
+      "path": "tests/stage1-network-end-to-end.test.mjs",
+      "size_bytes": 5240,
+      "sha256": "194e5a0e8486ea1adf954ab57da4eec51c7c130124d0275818c4b1fa2190d800"
+    },
+    {
+      "path": "tests/stage2-cache-authority.test.mjs",
+      "size_bytes": 10347,
+      "sha256": "d834c544e622b4e0177cf34294d658f22d880281171da206e7acce0c1c235037"
+    },
+    {
+      "path": "tests/stage2-input-sampling.test.mjs",
+      "size_bytes": 5194,
+      "sha256": "0e858653ec495ef4c11384fa26e4634bc1aa9e6be19e4349273ca04bf8c0ad6d"
+    },
+    {
+      "path": "tests/stage2-replay-cache-benchmark.mjs",
+      "size_bytes": 6019,
+      "sha256": "5e1667cff825ff123ed6bdddc8b6f1fd9eb06fd0084d454f8a7fdda0efd37e4c"
+    },
+    {
+      "path": "tests/stage2-replay-cache.test.mjs",
+      "size_bytes": 14523,
+      "sha256": "8cc04135cb1433d125b8d9ec7eee62176b97102f2f4a3b7dbd7a7c8bec13497c"
+    },
+    {
+      "path": "tests/stage2-stress-helpers.mjs",
+      "size_bytes": 2230,
+      "sha256": "e264e26119ed089a1579a5ed193452bef1318daf8da4df6cc3b7a9641fada0cd"
+    },
+    {
+      "path": "tests/stage2-sustained-network.test.mjs",
+      "size_bytes": 11027,
+      "sha256": "63089b69f86eebe4fcfec78fa4cf3c14b7cbe2b0f643d976e2b37a841c242870"
+    },
+    {
+      "path": "tests/stage3-d1-batching.test.mjs",
+      "size_bytes": 13746,
+      "sha256": "cbccbe92d25bc3a786354bd8aab4b47a29fcde7f068acbc684f3b8777c46bdc5"
+    },
+    {
+      "path": "tests/stage3-d1-benchmark.mjs",
+      "size_bytes": 2928,
+      "sha256": "20526a7a6b3c1065f88a79f716a040595d73ce0d8d4ddfd60f64f166c836d76b"
+    },
+    {
+      "path": "tests/stage3-d1-helpers.mjs",
+      "size_bytes": 2432,
+      "sha256": "6bd31fad8a85e8f106ae5a14820229254a234b563c87aa015c6fce46d759cf9a"
+    },
+    {
+      "path": "tests/stage3-effects-check.mjs",
+      "size_bytes": 10710,
+      "sha256": "2caea54fdfd657ed9b6d0a2d38f376cc670935d39c085a6f565db1b9cd056236"
+    },
+    {
+      "path": "tests/stage3-effects.test.mjs",
+      "size_bytes": 4740,
+      "sha256": "eb6c3d9bd5c7119efe916d3222fc87542399c3180f5c46c88b7f14ec5c28665a"
+    },
+    {
+      "path": "tests/stage3-immediate-priority.test.mjs",
+      "size_bytes": 6072,
+      "sha256": "a14ee88a45c243c7d109faeead984f2b5f1b601704f67eefb501a11c704fbf3d"
+    },
+    {
+      "path": "tests/stage3-skill-timing.test.mjs",
+      "size_bytes": 2139,
+      "sha256": "427807f448514ce425533976c89ae284ce8ff2bf7034c4e3e8c0cec59ed7078b"
+    },
+    {
+      "path": "tests/stage3-transport-priority.test.mjs",
+      "size_bytes": 7875,
+      "sha256": "c0e70a028ff25fc4dec77c2854bdec73d2e5e30afb94d5173037d53c27d9540d"
+    },
+    {
+      "path": "tests/stage4-effects-profile-loader.mjs",
+      "size_bytes": 737,
+      "sha256": "f2409d139f1da287bd00477063be508fbc7396ea5082c16c318e1d5140b7192c"
+    },
+    {
+      "path": "tests/stage4-effects-profile.mjs",
+      "size_bytes": 2662,
+      "sha256": "62e7dc4dcbcd4a3db0d7c1284164ddb4a5185800bdad8e70064eef79394a90f8"
+    },
+    {
+      "path": "tests/stage4-grip-anchors-check.mjs",
+      "size_bytes": 10320,
+      "sha256": "417da98d7430ee37999db8360ab1477b0df47d9958673519eb6a51f200364b91"
+    },
+    {
+      "path": "tests/stage4-grip-anchors.test.mjs",
+      "size_bytes": 1005,
+      "sha256": "728cebfc21b61d72b08576cac8cd9632a41391f3f2b5b8215753c06ddae4f7a5"
+    },
+    {
+      "path": "tests/stage4-pending-times.test.mjs",
+      "size_bytes": 3910,
+      "sha256": "ddd45f371838fe3a02fedf0c8db339aefa49865f04fdc7ef59a8f2803e378e20"
+    },
+    {
+      "path": "tests/stage4-presentation-view-check.mjs",
+      "size_bytes": 2945,
+      "sha256": "c820d1a2d5d2bc2d27a8b5d40f1231c3d631cb55a4bf65c61c510debb7b7ac1d"
+    },
+    {
+      "path": "tests/stage4-world-presentation.test.mjs",
+      "size_bytes": 13392,
+      "sha256": "421e4109918badb07c761fdf264f666f8c2c7fbfd01a9c484f1b7010ce9ea1b3"
+    },
+    {
+      "path": "tests/stage5-effects-lifecycle-check.mjs",
+      "size_bytes": 5214,
+      "sha256": "630d6774e19d9d0ad0df84f88e13fa87b34945fa6d9ad5f34ffcaf2a737808e0"
+    },
+    {
+      "path": "tests/stage5-effects-lifecycle.test.mjs",
+      "size_bytes": 460,
+      "sha256": "c8499e05fcebac542e1a2d83d3a9323b083890fa365b838531f0a1498dd203f1"
+    },
+    {
+      "path": "tests/stage5-geometry-cache.test.mjs",
+      "size_bytes": 3244,
+      "sha256": "bd6448e0be2b0ec6da1da413b65d222e8be600600f50e704ca88487949059a6f"
+    },
+    {
+      "path": "tests/stage5-handoff-clock.test.mjs",
+      "size_bytes": 3237,
+      "sha256": "1b3f691868439679103b27375cbbafab977f2aec6e1ef7987c209b71004d1619"
+    },
+    {
+      "path": "tests/stage5-replay-benchmark.mjs",
+      "size_bytes": 9579,
+      "sha256": "e49d90d2ac7823aff7053e595a64e70ecc36054f5373c4d9e098754c2075326b"
+    },
+    {
+      "path": "tests/stage59-initial-join-clock.test.mjs",
+      "size_bytes": 13167,
+      "sha256": "4686d44e724af35653c7def3202acc76417089d5af325b3d4cd86fe044bf5f0b"
+    },
+    {
+      "path": "tests/stage6-async-transport.test.mjs",
+      "size_bytes": 11580,
+      "sha256": "c5810450d6332a6151122900d1bd24967cd055bf4abdeb230a6c7cf19a033cfe"
+    },
+    {
+      "path": "tests/stage6-reconcile-job.test.mjs",
+      "size_bytes": 10551,
+      "sha256": "e77a6b02cb06c1a7770d55a9999d8ee5ab5a23bade3de0285300cbbbf092cd53"
+    },
+    {
+      "path": "tests/stage6-replay-coordinator.test.mjs",
+      "size_bytes": 7450,
+      "sha256": "d462e1fda346076a2153670135a1155c289902f22af16fccd81c2818d918d5a5"
+    },
+    {
+      "path": "tests/stage6-worker-node.mjs",
+      "size_bytes": 276,
+      "sha256": "0b1d23f2e59422e38eb252b6d50fc0f50c15ee04f34f0f01cb7d5d8db7468f83"
+    },
+    {
+      "path": "tests/stage6-worker-responsiveness-benchmark.mjs",
+      "size_bytes": 4162,
+      "sha256": "602463e14abb8366afa7ce343a991b285904a60aa17111236b26683990fd9cad"
+    },
+    {
+      "path": "tests/stage7-hidden-replay.test.mjs",
+      "size_bytes": 15252,
+      "sha256": "b52995e4602a8128a6aad4bea70cc423535a93c0cc34dd61faf496edcf98bc92"
+    },
+    {
+      "path": "tests/stage8-return-safety.test.mjs",
+      "size_bytes": 38818,
+      "sha256": "52abbbc66e3282eb3e2909ec2f3354432cbccf4bbc5a61de98259053da4986eb"
+    },
+    {
+      "path": "tests/stage9-join-recovery.test.mjs",
+      "size_bytes": 17694,
+      "sha256": "50e0e506fb1d376b61b8d542ea8ed97607207c4cf5797acbf71784602d891598"
+    },
+    {
+      "path": "tests/stage9-room-capacity.test.mjs",
+      "size_bytes": 18053,
+      "sha256": "1cceae80a9c1f403850bf2f423ed9a34711127b6310161f9923a82ac74ac385d"
+    },
+    {
+      "path": "tests/three-loader.mjs",
+      "size_bytes": 355,
+      "sha256": "ac1da23d5f02a203f6aeb1bdfbb44e67f303255f540d1edc471773418609e529"
+    },
+    {
+      "path": "tests/transport.test.mjs",
+      "size_bytes": 11152,
+      "sha256": "d614ac9f5d21510c95ff16ce13cea92fa2b2f7ed10590159fd14f738ad97da12"
+    },
+    {
+      "path": "tests/traversal.test.mjs",
+      "size_bytes": 3670,
+      "sha256": "695dfdb045c85643980b07c6be3c87e47d21088a91855847a2062cea0d78f931"
+    },
+    {
+      "path": "tests/triple-pull.test.mjs",
+      "size_bytes": 8121,
+      "sha256": "9ee40f4f61be16f9a1502906c2104d5e04637d2269878ed446f9af5268b94949"
+    },
+    {
+      "path": "tests/v58-hud-integration.test.mjs",
+      "size_bytes": 4636,
+      "sha256": "768c85e913904672635a7799ad26d3736ea8203d6cf4fce64cf0d159f0c24dc0"
+    },
+    {
+      "path": "tests/v58-skill-timing.test.mjs",
+      "size_bytes": 15235,
+      "sha256": "95334d7bfab47528ab566722121a76b2bdd4f58fb6476e7b4b2240edada4a68a"
+    },
+    {
+      "path": "tests/v59-initial-join-input-safety.test.mjs",
+      "size_bytes": 29382,
+      "sha256": "4bbe96dc5be90e3e160b375b1185422da3840f7fbacd3fbe1ee7482e1d68d724"
+    },
+    {
+      "path": "tests/v63-character-admission.test.mjs",
+      "size_bytes": 12544,
+      "sha256": "4c268c746ec34aa3dadf1db456d62db552a7ec684ab98756d7da5f4021d5f7d1"
+    },
+    {
+      "path": "tests/waiting-room-latency.test.mjs",
+      "size_bytes": 6610,
+      "sha256": "22147a7902e6b10b3c5e0bd273c557c7bfa0e540e979d87f355617304452ae15"
+    }
+  ]
+}
