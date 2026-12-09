@@ -16,7 +16,7 @@
 
 | 執行項目 | 結果 | 限制／證據 |
 | --- | --- | --- |
-| 原始環境 `npm test` | 逾時、未完成；約 10 分鐘後 SIGINT 停止 | glob 共 74 個 `*.test.mjs`；局部日誌有 340 條通過、1 條失敗，無最終摘要。其餘測試或檔案的完成／未完成數無法由局部輸出可靠推算，不是全套通過。 |
+| 原始環境 `npm test` | 逾時、未完成；約 10 分鐘後 SIGINT 停止 | glob 共 74 個 `*.test.mjs`；當時先讀到局部 340 通過、1 失敗，尚無摘要。2026-12-09 重讀同一日誌尾端：561 tests、550 pass、1 fail、10 cancelled、0 skipped／todo、0 suites，duration 609047.18075 ms。這是中止後輸出的摘要，不是自然完成或全套通過；詳見下節。 |
 | `tests/stage1-client-replay.test.mjs` | 6/6 通過，exit 0，約 0.18 秒 | 隔離單檔、外層 60 秒上限。 |
 | `tests/stage2-replay-cache.test.mjs` | 11/11 通過，exit 0，約 9.55 秒 | 隔離單檔、外層 60 秒上限。 |
 | `tests/scene-art.test.mjs`，原始 Python 環境 | 0/1 通過，exit 1，約 0.24 秒 | 外層 150 秒上限，沒有碰到 timeout；環境缺少 `PIL`。 |
@@ -28,9 +28,28 @@
 
 重現該單檔時，可使用既有 Python 建立獨立 venv，在 venv 安裝 `Pillow==11.3.0`，記錄實際 Python／Pillow 版本，再以 venv 的 Python PATH 與上述 Node 執行 `node --test tests/scene-art.test.mjs`，外層加 150 秒硬性上限。原始環境失敗與補依賴後通過應分別保留。
 
-整套停滯原因尚未定位。最後可見通過名稱是 stage1 檔案中的測試，不能由輸出順序定位卡住的檔案，也不能把缺 Pillow 當作整套停滯根因。未更動測試來取得通過結果。
+### 2026-12-09 既有日誌補正（未重跑）
+
+先前「最後可見通過名稱是 stage1、無最終摘要」反映停止前的局部輸出，不能當作尾端完整內容。QA3 本輪重讀原始檔，確認共有 751 行、75,911 bytes，mtime 台北 `2026-12-08 23:09:52.291+08:00`；第 646–653 行是上述摘要。依原執行 QA3 的停止紀錄，約 10 分鐘時送出 SIGINT 後才輸出此尾端；檔案 mtime 與約 609 秒的總時長可作輔助，但日誌未保存精確發訊時間、外層 shell exit code 或各項 signal 欄位，不能僅由 mtime 回推精確停止時刻。
+
+其中 1 fail 是前述 `scene-art.test.mjs` 的缺 Pillow 環境失敗。另 10 cancelled 對應以下測試檔；尾端均顯示 `Promise resolution is still pending but the event loop has already resolved`，檔案耗時約 603–608 秒：
+
+- `stage1-client-transport.test.mjs`
+- `stage3-immediate-priority.test.mjs`
+- `stage3-transport-priority.test.mjs`
+- `stage59-initial-join-clock.test.mjs`
+- `stage6-async-transport.test.mjs`
+- `stage9-join-recovery.test.mjs`
+- `stage9-room-capacity.test.mjs`
+- `transport.test.mjs`
+- `v59-initial-join-input-safety.test.mjs`
+- `v63-character-admission.test.mjs`
+
+上述均在 `tests/` 下。這十項是該次被中止、未完成的檔案項目，不是十個已定位的產品缺陷；也不代表每個檔案內未執行的測試數已知。整套停滯根因仍未定位，不能由輸出順序或缺 Pillow 推定。補 Pillow 後的單檔通過仍是另一筆驗證，沒有將它代入舊全套結果或宣稱整套通過。未更動測試來取得通過結果。
 
 原始日誌保留於本機：`/private/tmp/pudding-kitchen-recon-2026-12-08-test.log`；定向日誌為同前綴的 `-stage1-client-replay.log`、`-stage2-replay-cache.log`、`-scene-art.log`；補依賴後的日誌為同前綴的 `-pillow-install.log`、`-scene-art-pillow.log`。暫存路徑只作當次診斷指標，非永久或公開附件。
+
+本輪另將同一原始日誌保全於專案根目錄下 `.maintenance/followup-evidence/2026-12-09/original-suite-interrupted.log`，SHA256：`e5973c56d133792f6e0ec3018418f4691452f10aff0f6ca57cf392a3822a4a57`。此路徑以本機 ZIP 所在專案為基準；不是本文件 Git checkout 內的檔案，公開文件倉庫不附原始日誌。持有本機 evidence 者可用 `shasum -a 256` 核對，再讀第 646–653 行摘要與其後錯誤區塊；這是重查既有紀錄，不是重新執行測試的命令。
 
 ## 依賴稽核
 
@@ -55,3 +74,7 @@ QA3 已核對：JSON 共 253 項，與 ZIP 及本機來源的相對路徑、大�
 ## 尚未驗證
 
 尚未完成整套測試驗證或定位其逾時根因；未完成正式 V72／#108 來源比對、實機 WebGL／手機、兩個實體裝置的多人同步、實際剪貼簿、語音逐句試聽及所有素材權利核實。建置通過或局部測試通過均不能替代這些項目。
+
+## 2026-12-09 唯讀完整性複核
+
+QA3 重算 Source-Manifest 的 253 個本機來源檔大小與 SHA256，無不符；持久效能 evidence 包的 `SHA256SUMS` 11/11 通過。另以 Python 純讀取／hash 計算，兩角色 faces-v42 JSON 的 character ID、GLB `sourceSha256` 與 face generator + expressions 串接的 `generatorSha256` 均匹配。這些是檔案與 metadata 完整性檢查，沒有執行遊戲、烘焙或播放素材，也不是新的產品／全套測試通過證據。

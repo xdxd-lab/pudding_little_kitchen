@@ -55,3 +55,15 @@ Projects 最多兩層的相關名稱目錄候選只有 `Pudding-Little-Kitchen`�
 `public/vendor/THREE-LICENSE.txt` 明示 MIT License 與 Copyright © 2010–2026 three.js authors；`three.core.js`、`three.module.js` 的標頭明示 Three.js Authors／SPDX MIT，core 的 revision 為 186。清冊據此填入這兩個核心檔與授權檔的作者／授權標記，實際取得網址仍未知。addons 沒有因目錄名稱而一律推定同樣的作者或授權適用性。
 
 八個 GLB 頂層 `asset.version` 均為 glTF 2.0，`polar-bear-round-lower-v3.glb` 的 `asset.generator` 為 `Khronos glTF Blender I/O v4.3.47`，其餘七個為 `Khronos glTF Blender I/O v5.2.40`。這些是內嵌標記，不能證明實際建模流程、作者或權利。頂層 asset 沒有 copyright、頂層 extras 缺失；未逐節點檢查 extras，也未檢查 PNG／audio 的 metadata，因此其他欄位保持未知。
+
+## 2026-12-09 技術線索與證據界線
+
+本輪只讀取快照程式、metadata 與既有測試日誌；未播放音訊、執行遊戲、烘焙素材或連線測試正式房間。PM QA2 的跨目錄搜尋與語音格式核對，與下列 DEV 獨立靜態證據分開列示。
+
+- **文字與錄音支援分開判讀：** V64 標記快照的 `public/proximity-dialogue.js` 有北極熊文字對話；`public/recorded-dialogue.js:24` 則明確只匹配 `family==='pompompurin'` 的 20 句錄音，`:32` 固定布丁狗音檔路徑。`tests/recorded-dialogue.test.mjs:17,23` 也預期北極熊不匹配。這是該快照的程式與測試規格，不是本輪執行結果，也不能外推正式 V72 的支援情況。
+- **正式語音引用仍缺證據：** 已保存的公開 V72 `main.js` 單檔只提供 import 與通用音訊／角色 UI 線索；沒有取得對應的完整 `kitchen-audio.js`、錄音映射、場景觸發資料及正式音檔清冊，不能用本機 polar72 批次或發布紀錄代替正式逐句引用驗證。
+- **角色產物 hash 鏈：** `scripts/bake-character-faces.mjs:19–21` 將角色 GLB 的 SHA256 寫入 faces-v42 JSON 的 `sourceSha256`，並將對應 face generator 檔案與 `character-expressions.js` bytes 依序串接的 SHA256 寫入 `generatorSha256`；`scripts/validate-character-faces.mjs:5–10` 與 build 使用此規則檢查。QA3 以 Python 純 hash 獨立重算，兩角色的 character ID、source 與 generator hash 均相符。這只能檢查指定輸入與 baked metadata 一致，不能證明作者、生成時間、參考圖或授權。
+- **照片名不等於照片：** PM QA2 的 GLB scene extras 結果是兩版 surprised 的 `reference=1000013469.jpg`、`pompompurin.glb` 的 `reference_source=1000013468.jpg`。這補充了先前只檢查 GLB 頂層 metadata 的範圍；Projects／Downloads 精確檔名查無照片，照片實體、原始 Blender 檔、作者與權利仍未知。
+- **語音批次不等於正式採用：** PM QA2 的 polar72 CSV／manifest／WAV 72/72 與 ZIP hash 對應、格式可讀，僅證明本機批次的一致性。`voice_reported` 全 null，README 未逐句試聽；V69–V71 正式版使用哪些句子、是否同一音檔、播放時機與聲音身份仍須另驗。不公開原始台詞或音訊，不匯入或刪除素材。
+
+可執行的下一步是：取得完整正式來源與部署對應後，以逐句 ID、角色、場景、物件／觸發條件及音檔 hash 建立映射，再逐句試聽；素材作者、參照、工具與權利依據各自補證，不以 hash 相同替代權利核實。舊測試與 hash 基線保持不動。
