@@ -6,6 +6,8 @@
 
 [▶ 開始遊玩](https://pudding-little-kitchen.b892020xx.chatgpt.site/) · [版本更新紀錄](docs/Patch-Note.md) · [開發沿革與驗證狀態](docs/Development.md) · [美術與角色說明](docs/Credits.md)
 
+《布丁狗的小廚房》是非商用的同人作品，未獲 Sanrio 官方背書或贊助。
+
 ## 可以去哪裡？
 
 - **布丁狗的小廚房**：奶油色家具、棉花糖般的雲朵浮雕，以及可以用魔法推拉的家具。
